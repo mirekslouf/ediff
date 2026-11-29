@@ -22,7 +22,7 @@ Principle
 Installation
 ------------
 
-* Installation of `ediff` is simple:
+* Installation of ediff:
 	- `pip install ediff`
 * Additional packages (auto-installed with ediff if not present):
 	- Standard sci-libraries: `numpy`, `matplotlib`, `scipy`, `pandas`
